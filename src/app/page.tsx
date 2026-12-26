@@ -1,5 +1,5 @@
 "use client";
-
+import RfqForm from "@/components/RfqForm";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Sun, Moon, Globe, ArrowUpRight, Phone, Mail, MapPin } from "lucide-react";
