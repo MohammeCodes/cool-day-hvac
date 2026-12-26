@@ -3,7 +3,7 @@ import RfqForm from "@/components/RfqForm";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Sun, Moon, Globe, ArrowUpRight, Phone, Mail, MapPin } from "lucide-react";
-
+<RfqForm lang={lang} dark={dark} />
 const content = {
   en: {
     nav: {
