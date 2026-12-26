@@ -96,8 +96,8 @@ const content = {
     ],
     footer: {
       address: "ቡልጋሪያ፣ ዲምፕል ህንፃ፣ 1ኛ ፎቅ፣ አዲስ አበባ",
-      phone: "+251 911 287 470 / +251 911 205 702 (ኮልድ ሩም)",
-      email: "cooldayhvac@gmail.com",
+      phone: "+251 998 933 110 / +251 911 205 702 (ኮልድ ሩም)",
+      email: "cooldayethiopia@gmail.com",
       rights: "© 2026 ኩል ዴይ ኤችቫክ ቴክኖሎጂ። መብቱ በህግ የተጠበቀ ነው።",
     },
   },
@@ -127,7 +127,7 @@ export default function Home() {
       <header className={`sticky top-0 z-50 border-b backdrop-blur-md ${dark ? "bg-[#121212]/90 border-neutral-800" : "bg-white/90 border-neutral-200"}`}>
         <div className="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
           <Link href="/" className="text-xl md:text-2xl font-bold tracking-wider text-[#A51212]">
-            COOL DAY <span className={`text-xs font-medium tracking-widest ${dark ? "text-neutral-400" : "text-neutral-500"}`}>HVAC TECHNOLOGY</span>
+            COOL DAY <span className={`text-xs font-medium tracking-widest ${dark ? "text-neutral-400" : "text-neutral-500"}`}>HVAC </span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
