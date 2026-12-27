@@ -1,9 +1,10 @@
 "use client";
+
 import RfqForm from "@/components/RfqForm";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Sun, Moon, Globe, ArrowUpRight, Phone, Mail, MapPin } from "lucide-react";
-<RfqForm lang={lang} dark={dark} />
+
 const content = {
   en: {
     nav: {
@@ -162,7 +163,7 @@ export default function Home() {
             </button>
 
             <a
-              href="#contact"
+              href="#rfq"
               className="hidden sm:inline-block rounded-full bg-[#C8161D] px-5 py-2 text-sm font-medium text-white hover:bg-[#A51212] transition"
             >
               {t.nav.rfq}
@@ -185,7 +186,7 @@ export default function Home() {
           </p>
           <div className="flex flex-wrap gap-4 pt-2">
             <a
-              href="#contact"
+              href="#rfq"
               className="inline-flex items-center gap-2 rounded-full bg-[#A51212] px-7 py-3.5 text-white font-medium hover:bg-[#C8161D] transition"
             >
               {t.hero.ctaPrimary} <ArrowUpRight className="w-4 h-4" />
@@ -273,6 +274,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Request for Quotation (RFQ) Form */}
+      <RfqForm lang={lang} dark={dark} />
 
       {/* Contact / Footer */}
       <footer id="contact" className="bg-[#A51212] text-white pt-16 pb-8 px-6">
