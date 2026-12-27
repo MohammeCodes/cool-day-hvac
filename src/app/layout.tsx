@@ -2,20 +2,21 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Cool Day HVAC Technology | Addis Ababa",
-  description: "Premier importer of cold rooms, commercial ACs, compressors, and refrigerant gases in Ethiopia.",
+  title: "Cool Day HVAC Technology",
+  description:
+    "Premier importer and supplier of industrial HVAC, cold room, and refrigeration solutions in Ethiopia.",
+  verification: {
+    google: "HzGDndtjzsQI8uab_lcuvPgZCNZcaBe0aFxcDmarnpU",
+  },
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
     <html lang="en">
-      <head>
-        <script src="https://cdn.tailwindcss.com"></script>
-      </head>
       <body className="antialiased">{children}</body>
     </html>
   );
